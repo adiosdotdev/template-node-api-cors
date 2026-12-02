@@ -1,0 +1,10 @@
+type: api
+runtime:
+  name: node@24
+  health_path: /healthz
+  readiness_timeout_seconds: 120
+dependency_cmd: npm ci
+lint_cmd: node --check index.js
+test_cmd: npm test
+start_cmd: node index.js
+port: 8080
